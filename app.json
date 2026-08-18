@@ -22,6 +22,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "123b20ef-9699-4e87-a928-4217140e9712"
+      }
+    },
+    "owner": "mrvortexlabs"
   }
 }
